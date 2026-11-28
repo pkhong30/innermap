@@ -8,14 +8,16 @@
 <meta property="og:image" content="https://pkhong30.github.io/innermap/og-image.svg">
 <meta property="og:url" content="https://pkhong30.github.io/innermap/">
 <meta property="og:type" content="website">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Noto+Serif+KR:wght@300;400;600;900&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Noto+Serif+KR:wght@300;400;600;900&family=Song+Myung&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 :root{
-  --cream:#f7f3ed; --cream2:#ede8df; --cream3:#e2dbd0;
-  --ink:#1a1612;   --ink2:#2e2820;   --ink3:#4a4035;
-  --gold:#9a7a38;  --gold-lt:#c4a05a; --gold-dk:#6b5525;
+  /* 먹과 한지 palette (2026-11) */
+  --cream:#F3EEE6; --cream2:#E6DFD4; --cream3:#D9D0C2;
+  --ink:#1E1B18;   --ink2:#2A2622;   --ink3:#3F3832;
+  --gold:#A0824F;  --gold-lt:#BFA273; --gold-dk:#6E5733;
+  --seal:#A23A2A;
   --sage:#3a4a3f;
   --serif-en:'Cormorant Garamond',Georgia,serif;
   --serif-kr:'Noto Serif KR',serif;
@@ -67,6 +69,62 @@ footer{background:var(--ink);padding:60px 0 40px;text-align:center}
   .nav-right .nav-link{display:none}
   .container{padding:0 24px}
 }
+
+/* ===== 2026-11 redesign: hero enso ===== */
+.hero{background:var(--cream)}
+.hero-paper{position:absolute;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:multiply;background-size:100% 100%;background-repeat:no-repeat;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='2' seed='9'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .5 0 0 0 0 .38 0 0 0 .5 -.2'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23f)'/%3E%3C/svg%3E")}
+.hero-enso{position:absolute;left:50%;top:51%;width:min(820px,96vw);height:min(820px,96vw);transform:translate(-50%,-50%);z-index:1;pointer-events:none}
+.hero-enso .enso-line{stroke-dasharray:1700;stroke-dashoffset:1700;animation:ensoDraw 2.6s .2s cubic-bezier(.6,.1,.3,1) forwards}
+.hero-enso .enso-wash{opacity:0;animation:ensoWash 2s 1.4s forwards}
+@keyframes ensoDraw{to{stroke-dashoffset:0}}
+@keyframes ensoWash{to{opacity:.12}}
+.hero-seal{position:absolute;left:calc(50% + min(300px,34vw));top:calc(50% - min(300px,34vw));width:54px;height:54px;background:var(--seal);color:#f6e9dc;font-family:'Song Myung',var(--serif-kr);font-size:15px;line-height:1.1;display:grid;place-items:center;text-align:center;transform:rotate(-4deg);opacity:0;z-index:3;animation:fadeIn 1s 2.4s forwards}
+.hero-side{position:absolute;left:64px;bottom:72px;writing-mode:vertical-rl;font-family:'Song Myung',var(--serif-kr);font-size:19px;letter-spacing:4px;color:#8a7a66;z-index:2;opacity:0;animation:fadeIn 1.4s 1.8s forwards}
+.hero-label{font-family:var(--serif-kr);letter-spacing:8px;font-size:14px;color:var(--gold-dk)}
+.hero-title{font-family:'Song Myung',var(--serif-kr);font-weight:400;font-size:clamp(60px,9vw,118px);letter-spacing:-2px;line-height:1.1;margin-bottom:8px}
+.hero-desc{font-size:17px;color:var(--ink3);max-width:520px;margin-bottom:40px}
+.hero-free{position:relative;z-index:2;margin-top:16px;font-size:13px;color:#7a6a5a;letter-spacing:.3px;opacity:0;animation:fadeUp 1s 1.35s forwards}
+@media(max-width:768px){.hero-side{display:none}.hero-seal{left:auto;right:22px;top:110px;width:44px;height:44px;font-size:12px}.hero-desc{font-size:15px}}
+
+/* ===== six pillars map ===== */
+.pillars{padding:110px 0;background:var(--cream2,#ede8df);border-top:none}
+.pmap-wrap{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:center}
+.pmap-text h2{font-family:var(--serif-kr);font-weight:900;font-size:clamp(24px,3vw,34px);color:var(--ink);letter-spacing:-1px;line-height:1.35;margin-bottom:16px}
+.pmap-lead{font-size:15px;color:var(--ink3);line-height:2;margin-bottom:32px}
+.pmap-card{border-left:2px solid var(--gold);padding:6px 0 6px 24px;margin-bottom:32px;min-height:170px}
+.pmap-en{font-family:var(--serif-en);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.pmap-title{font-family:var(--serif-kr);font-weight:600;font-size:22px;color:var(--ink);margin:6px 0 8px}
+.pmap-q{font-family:'Song Myung',var(--serif-kr);font-size:18px;color:var(--gold-dk);margin-bottom:10px}
+.pmap-d{font-size:15px;color:var(--ink3);line-height:2;word-break:keep-all}
+.pmap-svg svg{width:100%;height:auto;overflow:visible}
+.pm-ring{fill:none;stroke:var(--gold);stroke-opacity:.35}
+.pm-ring.dash{stroke-dasharray:2 6;stroke-opacity:.3}
+.pm-hex{fill:none;stroke:var(--ink);stroke-opacity:.18}
+.pm-spokes line{stroke:var(--ink);stroke-opacity:.18}
+.pm-node{cursor:pointer;outline:none}
+.pm-node text{font-family:var(--serif-kr);font-size:17px;fill:var(--ink3);transition:fill .3s}
+.pm-dot{fill:var(--cream);stroke:var(--gold);stroke-width:2;transition:all .3s}
+.pm-halo{fill:var(--gold);opacity:0;transition:opacity .3s}
+.pm-node:hover .pm-dot,.pm-node.active .pm-dot,.pm-node:focus .pm-dot{fill:var(--gold)}
+.pm-node.active .pm-halo,.pm-node:focus .pm-halo{opacity:.15}
+.pm-node.active text,.pm-node:hover text{fill:var(--ink);font-weight:600}
+.pm-center{fill:var(--cream);stroke:var(--gold);stroke-width:1.5}
+.pm-center-ring{fill:none;stroke:var(--gold);stroke-opacity:.3}
+.pm-center-t{font-family:'Song Myung',var(--serif-kr);font-size:17px;fill:var(--gold-dk)}
+@media(max-width:900px){.pmap-wrap{grid-template-columns:1fr;gap:24px}.pmap-svg{order:-1;max-width:560px;margin:0 auto;padding:0 34px}.pm-node text{font-size:30px}.pm-center-t{font-size:19px}}
+@media(max-width:768px){.hero-enso{opacity:.55}}
+
+/* ===== 먹과 한지 — quiet luxury refinements ===== */
+body{background:var(--cream);color:var(--ink2)}
+.intro-body,.card-body,.pmap-d,.pmap-lead{opacity:1!important;color:var(--ink3)!important;font-size:15px!important;line-height:2.05!important}
+.nav-link{opacity:1;color:var(--ink3)}
+.card-arrow{opacity:.9}
+.intro-quote{font-family:'Song Myung',var(--serif-kr)!important;font-style:normal!important;font-size:clamp(22px,2.8vw,30px)!important;color:var(--ink)!important}
+.card-title{font-size:19px!important;color:var(--ink)!important}
+.card-label,.sec-label{color:var(--gold-dk)!important}
+.hero-free,.hero-side{color:#6f6458!important}
+*{border-radius:0!important;box-shadow:none!important}
+.divider{background:var(--cream3)!important;opacity:.6}
 </style>
 <style>
 /* HERO */
@@ -282,27 +340,26 @@ footer{background:var(--ink);padding:60px 0 40px;text-align:center}
 <!-- HERO -->
 <section class="hero">
   <div class="hero-texture"></div>
+  <div class="hero-paper"></div>
   <div class="hero-glow"></div>
 
-  <div class="hero-logo">
-    <svg viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="45" cy="45" r="42" stroke="#9a7a38" stroke-width="1.2" opacity=".4"/>
-      <path d="M45 8 A37 37 0 1 1 22 74" stroke="#9a7a38" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-      <circle cx="45" cy="45" r="4" fill="#9a7a38" opacity=".35"/>
-      <circle cx="45" cy="45" r="14" stroke="#9a7a38" stroke-width=".8" opacity=".2"/>
-    </svg>
-  </div>
+  <svg class="hero-enso" viewBox="0 0 640 640" aria-hidden="true">
+    <defs><filter id="brush"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="3" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="14"/></filter></defs>
+    <path class="enso-wash" d="M 470 128 C 600 230 600 430 470 520 C 340 610 150 580 95 430 C 40 280 140 110 300 92 C 360 86 410 96 440 112" fill="none" stroke="#1E1B18" stroke-width="30" stroke-linecap="round" opacity=".12" filter="url(#brush)"/>
+    <path class="enso-line" d="M 466 126 C 596 228 596 428 466 518 C 336 608 146 578 91 428 C 36 278 136 108 296 90" fill="none" stroke="#1E1B18" stroke-width="9" stroke-linecap="round" opacity=".5" filter="url(#brush)"/>
+  </svg>
+  <div class="hero-seal" aria-hidden="true">內面<br>之圖</div>
+  <div class="hero-side" aria-hidden="true">몸이 열릴 때 마음도 열립니다</div>
 
-  <div class="hero-label">Institute for Humanities &amp; Spirituality</div>
-  <div class="hero-institute">인문영성연구소</div>
+  <div class="hero-label">인문영성연구소</div>
   <h1 class="hero-title">내면의 지도</h1>
   <div class="hero-en">The Inner Map</div>
   <p class="hero-desc">
-    나를 알아가는 가장 깊은 여정<br>
-    분석심리학과 호흡을 통한 몸과 마음 수련이<br>하나로 만나는 자리
+    숨이 고요해질 때, 마음의 지도가 드러납니다.<br>
+    분석심리학과 몸 수련이 하나로 만나는 자리
   </p>
   <a href="https://open.kakao.com/o/svfCX8Yi" target="_blank" rel="noopener" class="hero-cta">상담 문의하기</a>
-  <p class="hero-free" style="margin-top:18px;font-size:13px;letter-spacing:.5px;opacity:.75">내면의 지도 인문영성연구소는 비영리로 운영되며, 모든 프로그램은 무료입니다.</p>
+  <p class="hero-free">내면의 지도 인문영성연구소는 비영리로 운영되며, 모든 프로그램은 무료입니다.</p>
 
   <div class="scroll-hint">
     <span>Scroll</span>
@@ -395,27 +452,72 @@ footer{background:var(--ink);padding:60px 0 40px;text-align:center}
 
 <div class="divider"></div>
 
-<!-- PILLARS -->
+<!-- PILLARS : 여섯 기둥 지도 -->
 <section class="pillars">
   <div class="container">
-    <div class="pillars-inner">
-      <div class="pillars-left reveal">
-        <span class="sec-label">Six Pillars</span>
-        <h2>여섯 개의 지혜가<br>하나로 흐릅니다</h2>
-        <p>각기 다른 언어를 쓰지만 하나의 근원적 물음을 향하는 여섯 기둥. 이것이 내면의 지도 인문영성연구소의 토대입니다.</p>
-       <a href="philosophy.html" class="pillars-link">철학 더 알아보기 →</a>
+    <div class="pmap-wrap">
+      <div class="pmap-text reveal">
+        <span class="sec-label">Six Pillars · 여섯 기둥</span>
+        <h2>여섯 개의 지혜가<br>하나의 물음으로 모입니다</h2>
+        <p class="pmap-lead">각기 다른 언어를 쓰지만, 모두 같은 물음을 향합니다. 지도 위의 기둥을 눌러 보세요.</p>
+        <div class="pmap-card" aria-live="polite">
+          <div class="pmap-en" id="pmEn">Analytical Psychology</div>
+          <div class="pmap-title" id="pmT">분석심리학</div>
+          <div class="pmap-q" id="pmQ">"나의 그림자와 원형은 무엇인가?"</div>
+          <p class="pmap-d" id="pmD">칼 융의 그림자, 원형, 개성화. 억압된 내면이 삶에서 어떻게 되풀이되는지 탐구합니다.</p>
+        </div>
+        <a href="philosophy.html" class="pillars-link">철학 더 알아보기 →</a>
       </div>
-      <div class="pillars-right reveal d2">
-        <div class="pill"><div class="pill-icon">🜁</div><div class="pill-label">칼 융<br>분석심리학</div></div>
-        <div class="pill"><div class="pill-icon">☯</div><div class="pill-label">동양<br>존재 탐구</div></div>
-        <div class="pill"><div class="pill-icon">◎</div><div class="pill-label">명상<br>수련</div></div>
-        <div class="pill"><div class="pill-icon">♾</div><div class="pill-label">영성<br>동반</div></div>
-        <div class="pill"><div class="pill-icon">🌙</div><div class="pill-label">오행<br>기질 분석</div></div>
-        <div class="pill"><div class="pill-icon">🌬</div><div class="pill-label">호흡과<br>몸 수련</div></div>
+      <div class="pmap-svg reveal d2">
+        <svg viewBox="-40 0 720 660" role="group" aria-label="여섯 기둥 지도">
+          <circle cx="320" cy="330" r="250" class="pm-ring"/>
+          <circle cx="320" cy="330" r="160" class="pm-ring dash"/>
+          <polygon points="320,80 536,205 536,455 320,580 104,455 104,205" class="pm-hex"/>
+          <g class="pm-spokes"><line x1="320" y1="330" x2="320" y2="80"/><line x1="320" y1="330" x2="536" y2="205"/><line x1="320" y1="330" x2="536" y2="455"/><line x1="320" y1="330" x2="320" y2="580"/><line x1="320" y1="330" x2="104" y2="455"/><line x1="320" y1="330" x2="104" y2="205"/></g>
+      <g class="pm-node active" data-i="0" tabindex="0" role="button" aria-label="분석심리학">
+        <circle class="pm-halo" cx="320" cy="80" r="22"/><circle class="pm-dot" cx="320" cy="80" r="7"/>
+        <text x="320" y="44" text-anchor="middle">분석심리학</text>
+      </g>
+      <g class="pm-node" data-i="1" tabindex="0" role="button" aria-label="동양 존재 탐구">
+        <circle class="pm-halo" cx="536" cy="205" r="22"/><circle class="pm-dot" cx="536" cy="205" r="7"/>
+        <text x="566" y="212" text-anchor="start">동양 존재 탐구</text>
+      </g>
+      <g class="pm-node" data-i="2" tabindex="0" role="button" aria-label="명상 수련">
+        <circle class="pm-halo" cx="536" cy="455" r="22"/><circle class="pm-dot" cx="536" cy="455" r="7"/>
+        <text x="566" y="462" text-anchor="start">명상 수련</text>
+      </g>
+      <g class="pm-node" data-i="3" tabindex="0" role="button" aria-label="영성 동반">
+        <circle class="pm-halo" cx="320" cy="580" r="22"/><circle class="pm-dot" cx="320" cy="580" r="7"/>
+        <text x="320" y="626" text-anchor="middle">영성 동반</text>
+      </g>
+      <g class="pm-node" data-i="4" tabindex="0" role="button" aria-label="오행 기질">
+        <circle class="pm-halo" cx="104" cy="455" r="22"/><circle class="pm-dot" cx="104" cy="455" r="7"/>
+        <text x="74" y="462" text-anchor="end">오행 기질</text>
+      </g>
+      <g class="pm-node" data-i="5" tabindex="0" role="button" aria-label="호흡 수련">
+        <circle class="pm-halo" cx="104" cy="205" r="22"/><circle class="pm-dot" cx="104" cy="205" r="7"/>
+        <text x="74" y="212" text-anchor="end">호흡 수련</text>
+      </g>
+          <circle cx="320" cy="330" r="62" class="pm-center-ring"/>
+          <circle cx="320" cy="330" r="48" class="pm-center"/>
+          <text x="320" y="325" text-anchor="middle" class="pm-center-t">나는</text>
+          <text x="320" y="347" text-anchor="middle" class="pm-center-t">누구인가</text>
+        </svg>
       </div>
     </div>
   </div>
 </section>
+<script>
+(function(){var D=[{t:'분석심리학',en:'Analytical Psychology',q:'"나의 그림자와 원형은 무엇인가?"',d:'칼 융의 그림자, 원형, 개성화. 억압된 내면이 삶에서 어떻게 되풀이되는지 탐구합니다.'},{t:'동양 존재 탐구',en:'Eastern Inquiry',q:'"지금 이 순간, 나는 본래 무엇인가?"',d:'선(禪)과 동양 사상의 물음으로, 생각 이전의 본래 모습을 비추어 봅니다.'},{t:'명상 수련',en:'Meditation',q:'"지금 이 순간, 나는 무엇을 느끼는가?"',d:'판단을 내려놓고 지금 여기의 몸과 마음을 있는 그대로 알아차립니다.'},{t:'영성 동반',en:'Spiritual Companionship',q:'"상처와 패턴은 어디서 왔는가?"',d:'한 사람의 영적 여정 곁에 함께 머물며, 상처와 되풀이되는 패턴의 뿌리를 함께 살핍니다.'},{t:'오행 기질',en:'Five Elements',q:'"나는 어떤 기질을 타고났는가?"',d:'목·화·토·금·수의 흐름으로 타고난 기질을 읽고, 융의 심리 유형과 교차해 이해합니다.'},{t:'호흡 수련',en:'Breath & Body',q:'"호흡이 고요해질 때, 마음도 열린다"',d:'단전호흡과 행공으로 몸을 열어, 마음 작업이 깊어질 바탕을 만듭니다.'}];
+var nodes=document.querySelectorAll('.pm-node');
+function pick(i){nodes.forEach(function(n){n.classList.toggle('active',n.dataset.i==i)});
+document.getElementById('pmEn').textContent=D[i].en;document.getElementById('pmT').textContent=D[i].t;
+document.getElementById('pmQ').textContent=D[i].q;document.getElementById('pmD').textContent=D[i].d;}
+nodes.forEach(function(n){n.addEventListener('click',function(){pick(n.dataset.i)});
+n.addEventListener('mouseenter',function(){pick(n.dataset.i)});
+n.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(n.dataset.i)}});});
+})();
+</script>
 
 <div class="divider"></div>
 
