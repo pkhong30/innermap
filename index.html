@@ -123,8 +123,46 @@ body{background:var(--cream);color:var(--ink2)}
 .card-title{font-size:19px!important;color:var(--ink)!important}
 .card-label,.sec-label{color:var(--gold-dk)!important}
 .hero-free,.hero-side{color:#6f6458!important}
-*{border-radius:0!important;box-shadow:none!important}
+*{border-radius:0!important}
 .divider{background:var(--cream3)!important;opacity:.6}
+
+/* ===== doors ===== */
+.doors{padding:120px 0;background:var(--cream2)}
+.doors-head{margin-bottom:56px}
+.doors-head h2,.books-head h2{font-family:'Song Myung',var(--serif-kr);font-weight:400;font-size:clamp(28px,3.6vw,42px);color:var(--ink);letter-spacing:-.5px;line-height:1.3}
+.door-list{border-top:1px solid var(--ink)}
+.door{display:grid;grid-template-columns:80px 1.1fr 1.6fr 48px;align-items:center;gap:32px;padding:38px 8px;border-bottom:1px solid rgba(30,27,24,.18);text-decoration:none;color:var(--ink);position:relative;transition:background .4s,padding .4s}
+.door::after{content:'';position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--gold);transition:width .6s cubic-bezier(.6,.1,.3,1)}
+.door:hover{background:rgba(255,255,255,.35);padding-left:20px}
+.door:hover::after{width:100%}
+.door-num{font-family:var(--serif-en);font-size:34px;color:var(--gold);line-height:1}
+.door-main{display:flex;flex-direction:column;gap:6px}
+.door-en{font-family:var(--serif-en);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-dk)}
+.door-title{font-family:var(--serif-kr);font-weight:600;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.5px}
+.door-body{font-size:15px;color:var(--ink3);line-height:1.95;word-break:keep-all}
+.door-arrow{font-family:var(--serif-en);font-size:26px;color:var(--ink);transition:transform .4s}
+.door:hover .door-arrow{transform:translateX(8px);color:var(--gold)}
+@media(max-width:768px){.doors{padding:80px 0}.door{grid-template-columns:44px 1fr 24px;gap:14px;padding:28px 0}.door-body{grid-column:2/3}.door-arrow{grid-row:1;grid-column:3}.door-num{font-size:24px}.door:hover{padding-left:0}}
+
+/* ===== books ===== */
+.books-sec{padding:120px 0 110px;background:var(--cream)}
+.books-head{text-align:center;margin-bottom:64px}
+.book-row{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;max-width:1040px;margin:0 auto}
+.book{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
+.book-cover{position:relative;display:block;aspect-ratio:2/3;width:72%;margin:0 auto 30px;padding:30px 22px;transition:transform .5s cubic-bezier(.3,.7,.3,1);box-shadow:0 1px 0 rgba(0,0,0,.05),18px 24px 40px -22px rgba(30,27,24,.55)!important}
+.book-cover::before{content:'';position:absolute;left:0;top:0;bottom:0;width:7px;background:rgba(0,0,0,.12)}
+.book:hover .book-cover{transform:translateY(-8px) rotate(-1deg)}
+.book-cover.ink{background:#1E1B18;color:#efe6d6}
+.book-cover.hanji{background:#E9E1D3;color:#1E1B18;outline:1px solid rgba(30,27,24,.12)}
+.book-cover.brass{background:#6E5733;color:#f3ead9}
+.bc-title{display:block;font-family:'Song Myung',var(--serif-kr);font-size:clamp(18px,1.7vw,22px);line-height:1.4;word-break:keep-all}
+.bc-mark{position:absolute;left:50%;top:68%;transform:translate(-50%,-50%);width:44px;height:44px;border:1px solid currentColor;display:grid;place-items:center;font-family:'Song Myung',serif;font-size:20px;opacity:.55}
+.bc-auth{position:absolute;left:22px;right:22px;bottom:24px;font-size:11px;letter-spacing:2px;opacity:.75}
+.book-auth{font-size:12px;letter-spacing:2px;color:var(--gold-dk);text-align:center;margin-bottom:6px}
+.book-title{font-family:var(--serif-kr);font-weight:600;font-size:19px;text-align:center;margin-bottom:10px}
+.book-body{font-size:14.5px;color:var(--ink3);line-height:1.9;text-align:center;word-break:keep-all;max-width:300px;margin:0 auto}
+.books-note{text-align:center;margin-top:56px;font-size:14px;color:var(--ink3)}
+@media(max-width:860px){.book-row{grid-template-columns:1fr;gap:64px;max-width:340px}.books-sec{padding:80px 0}}
 </style>
 <style>
 /* HERO */
@@ -420,31 +458,31 @@ body{background:var(--cream);color:var(--ink2)}
 
 <div class="divider"></div>
 
-<!-- CARDS -->
-<section class="cards-section">
+<!-- DOORS : 탐구의 문 -->
+<section class="doors">
   <div class="container">
-    <h2 class="cards-title reveal">탐구의 문을 선택하세요</h2>
-    <div class="cards-grid">
-      <a href="philosophy.html" class="card reveal">
-        <div class="card-num">01</div>
-        <div class="card-label">Philosophy</div>
-        <div class="card-title">철학과 통합 원리</div>
-        <div class="card-body">동서양 여섯 지혜가 어떻게 하나로 만나는지, 그 깊은 이론적 토대를 탐구합니다.</div>
-        <div class="card-arrow">→</div>
+    <div class="doors-head reveal">
+      <span class="sec-label">Three Doors · 탐구의 문</span>
+      <h2>어디에서 시작하시겠습니까</h2>
+    </div>
+    <div class="door-list">
+      <a href="philosophy.html" class="door reveal">
+        <span class="door-num">01</span>
+        <span class="door-main"><span class="door-en">Philosophy</span><span class="door-title">철학과 통합 원리</span></span>
+        <span class="door-body">동서양 여섯 지혜가 어떻게 하나로 만나는지, 그 이론적 토대를 탐구합니다.</span>
+        <span class="door-arrow" aria-hidden="true">→</span>
       </a>
-      <a href="programs.html" class="card reveal d1">
-        <div class="card-num">02</div>
-        <div class="card-label">Programs</div>
-        <div class="card-title">프로그램 안내</div>
-        <div class="card-body">깨어나는 8주 온라인 그룹, 10회기 1:1 통합 코칭, 하루 집중 워크숍. 모두 무료입니다. 당신의 여정에 맞는 탐구의 문.</div>
-        <div class="card-arrow">→</div>
+      <a href="programs.html" class="door reveal d1">
+        <span class="door-num">02</span>
+        <span class="door-main"><span class="door-en">Programs</span><span class="door-title">프로그램 안내</span></span>
+        <span class="door-body">깨어나는 8주 온라인 그룹, 10회기 1:1 통합 코칭, 하루 집중 워크숍. 모두 무료입니다.</span>
+        <span class="door-arrow" aria-hidden="true">→</span>
       </a>
-      <a href="about.html" class="card reveal d2">
-        <div class="card-num">03</div>
-        <div class="card-label">Director</div>
-        <div class="card-title">연구소장 소개</div>
-        <div class="card-body">목사이자 수련인. 신학, 철학, 상담심리학, 기공 수련을 두루 걸어온 홍승환 박사를 만납니다.</div>
-        <div class="card-arrow">→</div>
+      <a href="about.html" class="door reveal d2">
+        <span class="door-num">03</span>
+        <span class="door-main"><span class="door-en">Director</span><span class="door-title">연구소장 소개</span></span>
+        <span class="door-body">목사이자 수련인. 신학, 철학, 상담심리학, 기공 수련을 두루 걸어온 홍승환 박사를 만납니다.</span>
+        <span class="door-arrow" aria-hidden="true">→</span>
       </a>
     </div>
   </div>
@@ -522,33 +560,33 @@ n.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.prev
 <div class="divider"></div>
 
 <!-- BOOKS -->
-<section class="cards-section" id="books">
+<section class="books-sec" id="books">
   <div class="container">
-    <h2 class="cards-title reveal">연구소의 책</h2>
-    <div class="cards-grid">
-      <a href="https://www.millie.co.kr/v4/book/deb89d5238c14603" target="_blank" rel="noopener" class="card reveal">
-        <div class="card-num">01</div>
-        <div class="card-label">유향숙 · 홍승환</div>
-        <div class="card-title">엄마라는 감옥</div>
-        <div class="card-body">새장 문을 여는 열쇠. 두 상담사가 1년 동안 나눈 대화에서 태어난, 엄마와의 관계를 묻는 책.</div>
-        <div class="card-arrow">→</div>
+    <div class="books-head reveal">
+      <span class="sec-label">Books · 연구소의 책</span>
+      <h2>글로 이어지는 여정</h2>
+    </div>
+    <div class="book-row">
+      <a href="https://www.millie.co.kr/v4/book/deb89d5238c14603" target="_blank" rel="noopener" class="book reveal">
+        <span class="book-cover ink" aria-hidden="true"><span class="bc-title">엄마라는 감옥</span><span class="bc-mark">內</span><span class="bc-auth">유향숙 · 홍승환</span></span>
+        <span class="book-auth">유향숙 · 홍승환</span>
+        <span class="book-title">엄마라는 감옥</span>
+        <span class="book-body">새장 문을 여는 열쇠. 두 상담사가 1년 동안 나눈 대화에서 태어난, 엄마와의 관계를 묻는 책.</span>
       </a>
-      <a href="https://www.aladin.co.kr/Search/wSearchResult.aspx?AuthorSearch=%ED%99%8D%EC%8A%B9%ED%99%98@10777449&BranchType=9" target="_blank" rel="noopener" class="card reveal d1">
-        <div class="card-num">02</div>
-        <div class="card-label">홍승환 · 고영운</div>
-        <div class="card-title">우리가 진실이라고<br>부르는 것들 1 · 2</div>
-        <div class="card-body">신, 자아, 역사, 자본을 해부하고, 초연결 사회의 노이즈 속에서 나만의 진실을 식별하는 대화.</div>
-        <div class="card-arrow">→</div>
+      <a href="https://www.aladin.co.kr/Search/wSearchResult.aspx?AuthorSearch=%ED%99%8D%EC%8A%B9%ED%99%98@10777449&BranchType=9" target="_blank" rel="noopener" class="book reveal d1">
+        <span class="book-cover hanji" aria-hidden="true"><span class="bc-title">우리가<br>진실이라고<br>부르는 것들</span><span class="bc-mark">內</span><span class="bc-auth">홍승환 · 고영운</span></span>
+        <span class="book-auth">홍승환 · 고영운</span>
+        <span class="book-title">우리가 진실이라고 부르는 것들 1 · 2</span>
+        <span class="book-body">신, 자아, 역사, 자본을 해부하고, 초연결 사회의 노이즈 속에서 나만의 진실을 식별하는 대화.</span>
       </a>
-      <a href="https://www.aladin.co.kr/Search/wSearchResult.aspx?AuthorSearch=%ED%99%8D%EC%8A%B9%ED%99%98@10777449&BranchType=9" target="_blank" rel="noopener" class="card reveal d2">
-        <div class="card-num">03</div>
-        <div class="card-label">홍승환</div>
-        <div class="card-title">멈추는 자가 살아난다</div>
-        <div class="card-body">감정의 폭풍 속에서 나를 되찾는 법.</div>
-        <div class="card-arrow">→</div>
+      <a href="https://www.aladin.co.kr/Search/wSearchResult.aspx?AuthorSearch=%ED%99%8D%EC%8A%B9%ED%99%98@10777449&BranchType=9" target="_blank" rel="noopener" class="book reveal d2">
+        <span class="book-cover brass" aria-hidden="true"><span class="bc-title">멈추는 자가 살아난다</span><span class="bc-mark">內</span><span class="bc-auth">홍승환</span></span>
+        <span class="book-auth">홍승환</span>
+        <span class="book-title">멈추는 자가 살아난다</span>
+        <span class="book-body">감정의 폭풍 속에서 나를 되찾는 법.</span>
       </a>
     </div>
-    <p class="reveal" style="text-align:center;margin-top:28px;font-size:14px;opacity:.75">전자책은 알라딘 · 교보문고 · 예스24 · 밀리의 서재에서 만날 수 있습니다.</p>
+    <p class="books-note reveal">전자책은 알라딘 · 교보문고 · 예스24 · 밀리의 서재에서 만날 수 있습니다.</p>
   </div>
 </section>
 

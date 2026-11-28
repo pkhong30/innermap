@@ -8,14 +8,14 @@
 <meta property="og:image" content="https://pkhong30.github.io/innermap/og-image.svg">
 <meta property="og:url" content="https://pkhong30.github.io/innermap/philosophy.html">
 <meta property="og:type" content="website">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Noto+Serif+KR:wght@300;400;600;900&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Song+Myung&family=Noto+Serif+KR:wght@300;400;600;900&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 :root{
-  --cream:#f7f3ed;--cream2:#ede8df;--cream3:#e2dbd0;
-  --ink:#1a1612;--ink2:#2e2820;--ink3:#4a4035;
-  --gold:#9a7a38;--gold-lt:#c4a05a;--gold-dk:#6b5525;
+  --cream:#F3EEE6;--cream2:#E6DFD4;--cream3:#D9D0C2;
+  --ink:#1E1B18;--ink2:#2A2622;--ink3:#3F3832;
+  --gold:#A0824F;--gold-lt:#BFA273;--gold-dk:#6E5733;
   --serif-en:'Cormorant Garamond',Georgia,serif;
   --serif-kr:'Noto Serif KR',serif;
   --sans-kr:'Noto Sans KR',sans-serif;
@@ -27,10 +27,10 @@ nav.scrolled{background:rgba(247,243,237,.96);backdrop-filter:blur(12px);padding
 .nav-logo{text-decoration:none;display:flex;align-items:center;gap:14px}
 .logo-mark{width:36px;height:36px;flex-shrink:0}
 .logo-text{display:flex;flex-direction:column}
-.logo-top{font-family:var(--sans-kr);font-weight:300;font-size:9px;color:var(--ink3);letter-spacing:2.5px;margin-bottom:1px;opacity:.7}
+.logo-top{font-family:var(--sans-kr);font-weight:300;font-size:9px;color:var(--ink3);letter-spacing:2.5px;margin-bottom:1px;opacity:1}
 .logo-main{font-family:var(--serif-kr);font-weight:900;font-size:15px;color:var(--ink);letter-spacing:-.2px;line-height:1}
 .nav-right{display:flex;align-items:center;gap:28px}
-.nav-link{font-family:var(--serif-kr);font-weight:300;font-size:13px;color:var(--ink3);text-decoration:none;letter-spacing:.3px;transition:color .3s;opacity:.7}
+.nav-link{font-family:var(--serif-kr);font-weight:300;font-size:15px;color:var(--ink3);text-decoration:none;letter-spacing:.3px;transition:color .3s;opacity:1}
 .nav-link:hover,.nav-link.active{color:var(--gold);opacity:1}
 .nav-cta{font-family:var(--serif-en);font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--cream);background:var(--ink);padding:9px 22px;text-decoration:none;transition:all .3s}
 .nav-cta:hover{background:var(--gold)}
@@ -53,6 +53,11 @@ footer{background:var(--ink);padding:56px 0 36px;text-align:center}
 .ft-cta:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 .ft-copy{font-family:var(--sans-kr);font-weight:300;font-size:10px;color:rgba(255,255,255,.12);letter-spacing:.5px}
 @media(max-width:860px){nav{padding:16px 20px}nav.scrolled{padding:10px 20px}.nav-right .nav-link{display:none}.container{padding:0 20px}}
+
+/* 먹과 한지 refinements (2026-11) */
+*{border-radius:0!important}
+.sec-label{color:var(--gold-dk)!important}
+p{word-break:keep-all}
 </style>
 <style>
 /* PAGE HERO */

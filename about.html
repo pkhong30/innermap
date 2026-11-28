@@ -5,14 +5,14 @@
 <title>연구소장 홍승환 — 내면의 지도 인문영성연구소</title>
 <meta property="og:title" content="연구소장 홍승환 — 내면의 지도 인문영성연구소">
 <meta property="og:description" content="목사, 분석심리학자, 명상가. 몸과 마음, 영성을 평생 화두로 삼아온 사람.">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Noto+Serif+KR:wght@300;400;600;900&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Song+Myung&family=Noto+Serif+KR:wght@300;400;600;900&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 :root{
-  --cream:#f7f3ed; --cream2:#ede8df; --cream3:#e2dbd0;
-  --ink:#1a1612;   --ink2:#2e2820;   --ink3:#4a4035;
-  --gold:#9a7a38;  --gold-lt:#c4a05a; --gold-dk:#6b5525;
+  --cream:#F3EEE6;--cream2:#E6DFD4;--cream3:#D9D0C2;
+  --ink:#1E1B18;--ink2:#2A2622;--ink3:#3F3832;
+  --gold:#A0824F;--gold-lt:#BFA273;--gold-dk:#6E5733;
   --sage:#3a4a3f;
   --serif-en:'Cormorant Garamond',Georgia,serif;
   --serif-kr:'Noto Serif KR',serif;
@@ -27,10 +27,10 @@ nav.scrolled{background:rgba(247,243,237,.96);backdrop-filter:blur(12px);padding
 .nav-logo{text-decoration:none;display:flex;align-items:center;gap:14px}
 .logo-mark{width:38px;height:38px;flex-shrink:0}
 .logo-text{display:flex;flex-direction:column}
-.logo-top{font-family:var(--sans-kr);font-weight:300;font-size:9px;color:var(--ink3);letter-spacing:2.5px;margin-bottom:1px;opacity:.7}
+.logo-top{font-family:var(--sans-kr);font-weight:300;font-size:9px;color:var(--ink3);letter-spacing:2.5px;margin-bottom:1px;opacity:1}
 .logo-main{font-family:var(--serif-kr);font-weight:900;font-size:15px;color:var(--ink);letter-spacing:-.2px;line-height:1}
 .nav-right{display:flex;align-items:center;gap:32px}
-.nav-link{font-family:var(--serif-kr);font-weight:300;font-size:13px;color:var(--ink3);text-decoration:none;letter-spacing:.3px;transition:color .3s;opacity:.7}
+.nav-link{font-family:var(--serif-kr);font-weight:300;font-size:15px;color:var(--ink3);text-decoration:none;letter-spacing:.3px;transition:color .3s;opacity:1}
 .nav-link:hover,.nav-link.active{color:var(--gold);opacity:1}
 .nav-cta{font-family:var(--serif-en);font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--cream);background:var(--ink);padding:9px 22px;text-decoration:none;transition:all .3s}
 .nav-cta:hover{background:var(--gold)}
@@ -93,34 +93,34 @@ footer{background:var(--ink);padding:60px 0 40px;text-align:center}
 .bio{padding:100px 0;background:var(--cream)}
 .bio-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
 .bio-left h2{font-family:var(--serif-kr);font-weight:900;font-size:clamp(24px,3vw,32px);color:var(--ink);letter-spacing:-1px;line-height:1.25;margin-bottom:24px}
-.bio-left p{font-size:13.5px;color:var(--ink3);line-height:2.35;margin-bottom:16px;opacity:.8}
+.bio-left p{font-size:15px;color:var(--ink3);line-height:2.35;margin-bottom:16px;opacity:1}
 .bio-left p:last-child{margin-bottom:0}
 
 .edu{display:flex;flex-direction:column;gap:0;border-left:1px solid rgba(154,122,56,.25);padding-left:28px;margin-top:8px}
 .edu-item{padding:18px 0;border-bottom:1px solid rgba(154,122,56,.1);position:relative}
 .edu-item::before{content:'';position:absolute;left:-33px;top:24px;width:8px;height:8px;border-radius:50%;background:var(--cream2);border:1.5px solid var(--gold)}
 .edu-school{font-family:var(--serif-en);font-size:10px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:4px;opacity:.8}
-.edu-detail{font-family:var(--serif-kr);font-size:13px;color:var(--ink3);line-height:1.7;opacity:.8}
+.edu-detail{font-family:var(--serif-kr);font-size:15px;color:var(--ink3);line-height:1.7;opacity:1}
 .edu-degree{font-weight:600;color:var(--ink)}
 
 .keyword-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
-.kw{font-family:var(--serif-kr);font-size:11.5px;color:var(--ink3);background:var(--cream2);padding:6px 14px;opacity:.8}
+.kw{font-family:var(--serif-kr);font-size:11.5px;color:var(--ink3);background:var(--cream2);padding:6px 14px;opacity:1}
 
 /* 저서 */
 .books{margin-top:44px;padding-top:28px;border-top:1px solid rgba(154,122,56,.18)}
 .books-title{font-family:var(--serif-en);font-size:10px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;margin-bottom:18px}
 .book-list{display:flex;flex-direction:column;gap:10px}
-.book-item{display:flex;align-items:baseline;gap:12px;font-family:var(--serif-kr);font-size:13.5px;color:var(--ink3);line-height:1.8;opacity:.85}
+.book-item{display:flex;align-items:baseline;gap:12px;font-family:var(--serif-kr);font-size:15px;color:var(--ink3);line-height:1.8;opacity:1}
 .book-item::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--gold);flex-shrink:0;transform:translateY(-2px)}
 .book-item em{font-family:var(--serif-kr);font-style:normal;color:var(--ink);font-weight:600}
 .book-item .co-author{font-size:11.5px;color:var(--gold-dk);white-space:nowrap}
-.book-stores{margin-top:18px;font-family:var(--serif-kr);font-size:11.5px;color:var(--ink3);line-height:1.9;opacity:.65}
+.book-stores{margin-top:18px;font-family:var(--serif-kr);font-size:11.5px;color:var(--ink3);line-height:1.9;opacity:1}
 
 /* YOUTUBE */
 .yt-section{padding:80px 0;background:var(--cream2)}
 .yt-inner{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 .yt-left h2{font-family:var(--serif-kr);font-weight:900;font-size:clamp(22px,3vw,30px);color:var(--ink);letter-spacing:-1px;margin-bottom:16px}
-.yt-left p{font-size:13.5px;color:var(--ink3);line-height:2.3;margin-bottom:28px;opacity:.8}
+.yt-left p{font-size:15px;color:var(--ink3);line-height:2.3;margin-bottom:28px;opacity:1}
 .yt-btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--serif-en);font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--cream);background:#c00;padding:12px 24px;text-decoration:none;transition:all .3s}
 .yt-btn:hover{background:#a00}
 .yt-card{background:var(--ink);padding:40px;position:relative;overflow:hidden}
@@ -173,6 +173,11 @@ footer{background:var(--ink);padding:60px 0 40px;text-align:center}
   .path-word,.path-step:nth-child(even) .path-word{order:0;text-align:left}
   .path-step:nth-child(even) .path-text{order:0;text-align:left}
 }
+
+/* 먹과 한지 refinements (2026-11) */
+*{border-radius:0!important}
+.sec-label{color:var(--gold-dk)!important}
+p{word-break:keep-all}
 </style>
 </head>
 <body>

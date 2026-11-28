@@ -11,9 +11,9 @@
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 :root{
-  --cream:#f7f3ed;--cream2:#ede8df;--cream3:#e2dbd0;
-  --ink:#1a1612;--ink2:#2e2820;--ink3:#4a4035;
-  --gold:#9a7a38;--gold-lt:#c4a05a;--gold-dk:#6b5525;
+  --cream:#F3EEE6;--cream2:#E6DFD4;--cream3:#D9D0C2;
+  --ink:#1E1B18;--ink2:#2A2622;--ink3:#3F3832;
+  --gold:#A0824F;--gold-lt:#BFA273;--gold-dk:#6E5733;
   --serif:'Cormorant Garamond',Georgia,serif;
   --sans:'Noto Sans KR',sans-serif;
 }
@@ -70,7 +70,7 @@ nav.scrolled .lang-switch:hover{color:var(--gold);border-color:var(--gold)}
 .about-sec{padding:110px 0;background:var(--cream)}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;margin-top:60px}
 .about-text h2{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3.5vw,42px);color:var(--ink);letter-spacing:-.5px;line-height:1.15;margin-bottom:20px}
-.about-text p{font-size:14px;color:var(--ink3);line-height:2.3;opacity:.85}
+.about-text p{font-size:14px;color:var(--ink3);line-height:2.3;opacity:1}
 .about-text p+p{margin-top:16px}
 .about-pillars{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;background:var(--cream3)}
 .pillar{background:var(--cream2);padding:28px 22px;text-align:center}
@@ -88,7 +88,7 @@ nav.scrolled .lang-switch:hover{color:var(--gold);border-color:var(--gold)}
 .pc-num{font-family:var(--serif);font-size:54px;font-weight:300;color:var(--gold);opacity:.1;line-height:1;margin-bottom:18px}
 .pc-type{font-family:var(--serif);font-size:9px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:8px;opacity:.75}
 .pc-title{font-family:var(--serif);font-weight:500;font-size:18px;color:var(--ink);margin-bottom:10px;line-height:1.3}
-.pc-desc{font-size:13px;color:var(--ink3);line-height:2;opacity:.75}
+.pc-desc{font-size:15px;color:var(--ink3);line-height:2;opacity:1}
 .pc-meta{font-family:var(--serif);font-size:11px;color:var(--gold-dk);margin-top:16px;opacity:.85;font-style:italic}
 
 /* BREATHWORK SECTION */
@@ -105,7 +105,7 @@ nav.scrolled .lang-switch:hover{color:var(--gold);border-color:var(--gold)}
 /* FINAL CTA */
 .final-cta{padding:130px 8%;text-align:center;background:var(--cream2)}
 .final-cta h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4.5vw,60px);line-height:1.1;letter-spacing:-.5px;color:var(--ink);margin-bottom:22px}
-.final-cta p{max-width:580px;margin:0 auto;font-size:14px;line-height:2.3;color:var(--ink3);opacity:.75;font-style:italic}
+.final-cta p{max-width:580px;margin:0 auto;font-size:14px;line-height:2.3;color:var(--ink3);opacity:1;font-style:italic}
 .btn-dark{display:inline-block;font-family:var(--serif);font-size:11px;letter-spacing:4px;text-transform:uppercase;text-decoration:none;background:var(--ink);color:var(--cream);padding:15px 42px;transition:all .3s;margin-top:40px}
 .btn-dark:hover{background:var(--gold)}
 .btn-outline{display:inline-block;font-family:var(--serif);font-size:11px;letter-spacing:3px;text-transform:uppercase;text-decoration:none;border:1px solid rgba(154,122,56,.5);color:var(--gold-dk);padding:13px 32px;transition:all .3s;margin-top:40px;margin-left:16px}
@@ -130,6 +130,11 @@ footer{background:var(--ink);padding:60px 0 36px;text-align:center}
   .about-pillars,.prog-cards{grid-template-columns:1fr}
   .hero{padding:140px 7% 80px}
 }
+
+/* 먹과 한지 refinements (2026-11) */
+*{border-radius:0!important}
+.sec-label{color:var(--gold-dk)!important}
+p{word-break:keep-all}
 </style>
 </head>
 <body>

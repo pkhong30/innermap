@@ -11,9 +11,9 @@
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 :root{
-  --cream:#f7f3ed;--cream2:#ede8df;--cream3:#e2dbd0;
-  --ink:#1a1612;--ink2:#2e2820;--ink3:#4a4035;
-  --gold:#9a7a38;--gold-lt:#c4a05a;--gold-dk:#6b5525;
+  --cream:#F3EEE6;--cream2:#E6DFD4;--cream3:#D9D0C2;
+  --ink:#1E1B18;--ink2:#2A2622;--ink3:#3F3832;
+  --gold:#A0824F;--gold-lt:#BFA273;--gold-dk:#6E5733;
   --serif:'Cormorant Garamond',Georgia,serif;
   --sans:'Noto Sans KR',sans-serif;
 }
@@ -63,8 +63,8 @@ nav.scrolled .lang-switch:hover{color:var(--gold);border-color:var(--gold)}
 .pillar-type{font-family:var(--serif);font-size:9px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:8px;opacity:.75}
 .pillar-title{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--ink);margin-bottom:4px}
 .pillar-sub{font-family:var(--serif);font-style:italic;font-size:13px;color:var(--gold-dk);margin-bottom:14px}
-.pillar-q{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--ink3);margin-bottom:14px;opacity:.7;line-height:1.6}
-.pillar-desc{font-size:13px;color:var(--ink3);line-height:2.1;opacity:.82}
+.pillar-q{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--ink3);margin-bottom:14px;opacity:1;line-height:1.6}
+.pillar-desc{font-size:15px;color:var(--ink3);line-height:2.1;opacity:1}
 
 /* INTEGRATION */
 .integration-sec{padding:100px 0;background:var(--ink)}
@@ -89,7 +89,7 @@ nav.scrolled .lang-switch:hover{color:var(--gold);border-color:var(--gold)}
 .cross-left{padding:24px 28px;border-right:1px solid rgba(154,122,56,.1);display:flex;align-items:center;gap:12px}
 .cross-icon{font-size:18px}
 .cross-label{font-family:var(--serif);font-weight:500;font-size:13px;color:var(--ink);line-height:1.5}
-.cross-right{padding:24px 28px;font-size:13px;color:var(--ink3);line-height:2;opacity:.82}
+.cross-right{padding:24px 28px;font-size:15px;color:var(--ink3);line-height:2;opacity:1}
 
 /* CTA STRIP */
 .cta-strip{padding:80px 8%;text-align:center;background:var(--cream3)}
@@ -116,6 +116,11 @@ footer{background:var(--ink);padding:56px 0 36px;text-align:center}
   .cross-row{grid-template-columns:1fr}
   .cross-left{border-right:none;border-bottom:1px solid rgba(154,122,56,.1)}
 }
+
+/* 먹과 한지 refinements (2026-11) */
+*{border-radius:0!important}
+.sec-label{color:var(--gold-dk)!important}
+p{word-break:keep-all}
 </style>
 </head>
 <body>
