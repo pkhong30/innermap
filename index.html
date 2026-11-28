@@ -70,99 +70,6 @@ footer{background:var(--ink);padding:60px 0 40px;text-align:center}
   .container{padding:0 24px}
 }
 
-/* ===== 2026-11 redesign: hero enso ===== */
-.hero{background:var(--cream)}
-.hero-paper{position:absolute;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:multiply;background-size:100% 100%;background-repeat:no-repeat;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='2' seed='9'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .5 0 0 0 0 .38 0 0 0 .5 -.2'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23f)'/%3E%3C/svg%3E")}
-.hero-enso{position:absolute;left:50%;top:51%;width:min(820px,96vw);height:min(820px,96vw);transform:translate(-50%,-50%);z-index:1;pointer-events:none}
-.hero-enso .enso-line{stroke-dasharray:1700;stroke-dashoffset:1700;animation:ensoDraw 2.6s .2s cubic-bezier(.6,.1,.3,1) forwards}
-.hero-enso .enso-wash{opacity:0;animation:ensoWash 2s 1.4s forwards}
-@keyframes ensoDraw{to{stroke-dashoffset:0}}
-@keyframes ensoWash{to{opacity:.12}}
-.hero-seal{position:absolute;left:calc(50% + min(300px,34vw));top:calc(50% - min(300px,34vw));width:54px;height:54px;background:var(--seal);color:#f6e9dc;font-family:'Song Myung',var(--serif-kr);font-size:15px;line-height:1.1;display:grid;place-items:center;text-align:center;transform:rotate(-4deg);opacity:0;z-index:3;animation:fadeIn 1s 2.4s forwards}
-.hero-side{position:absolute;left:64px;bottom:72px;writing-mode:vertical-rl;font-family:'Song Myung',var(--serif-kr);font-size:19px;letter-spacing:4px;color:#8a7a66;z-index:2;opacity:0;animation:fadeIn 1.4s 1.8s forwards}
-.hero-label{font-family:var(--serif-kr);letter-spacing:8px;font-size:14px;color:var(--gold-dk)}
-.hero-title{font-family:'Song Myung',var(--serif-kr);font-weight:400;font-size:clamp(60px,9vw,118px);letter-spacing:-2px;line-height:1.1;margin-bottom:8px}
-.hero-desc{font-size:17px;color:var(--ink3);max-width:520px;margin-bottom:40px}
-.hero-free{position:relative;z-index:2;margin-top:16px;font-size:13px;color:#7a6a5a;letter-spacing:.3px;opacity:0;animation:fadeUp 1s 1.35s forwards}
-@media(max-width:768px){.hero-side{display:none}.hero-seal{left:auto;right:22px;top:110px;width:44px;height:44px;font-size:12px}.hero-desc{font-size:15px}}
-
-/* ===== six pillars map ===== */
-.pillars{padding:110px 0;background:var(--cream2,#ede8df);border-top:none}
-.pmap-wrap{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:center}
-.pmap-text h2{font-family:var(--serif-kr);font-weight:900;font-size:clamp(24px,3vw,34px);color:var(--ink);letter-spacing:-1px;line-height:1.35;margin-bottom:16px}
-.pmap-lead{font-size:15px;color:var(--ink3);line-height:2;margin-bottom:32px}
-.pmap-card{border-left:2px solid var(--gold);padding:6px 0 6px 24px;margin-bottom:32px;min-height:170px}
-.pmap-en{font-family:var(--serif-en);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
-.pmap-title{font-family:var(--serif-kr);font-weight:600;font-size:22px;color:var(--ink);margin:6px 0 8px}
-.pmap-q{font-family:'Song Myung',var(--serif-kr);font-size:18px;color:var(--gold-dk);margin-bottom:10px}
-.pmap-d{font-size:15px;color:var(--ink3);line-height:2;word-break:keep-all}
-.pmap-svg svg{width:100%;height:auto;overflow:visible}
-.pm-ring{fill:none;stroke:var(--gold);stroke-opacity:.35}
-.pm-ring.dash{stroke-dasharray:2 6;stroke-opacity:.3}
-.pm-hex{fill:none;stroke:var(--ink);stroke-opacity:.18}
-.pm-spokes line{stroke:var(--ink);stroke-opacity:.18}
-.pm-node{cursor:pointer;outline:none}
-.pm-node text{font-family:var(--serif-kr);font-size:17px;fill:var(--ink3);transition:fill .3s}
-.pm-dot{fill:var(--cream);stroke:var(--gold);stroke-width:2;transition:all .3s}
-.pm-halo{fill:var(--gold);opacity:0;transition:opacity .3s}
-.pm-node:hover .pm-dot,.pm-node.active .pm-dot,.pm-node:focus .pm-dot{fill:var(--gold)}
-.pm-node.active .pm-halo,.pm-node:focus .pm-halo{opacity:.15}
-.pm-node.active text,.pm-node:hover text{fill:var(--ink);font-weight:600}
-.pm-center{fill:var(--cream);stroke:var(--gold);stroke-width:1.5}
-.pm-center-ring{fill:none;stroke:var(--gold);stroke-opacity:.3}
-.pm-center-t{font-family:'Song Myung',var(--serif-kr);font-size:17px;fill:var(--gold-dk)}
-@media(max-width:900px){.pmap-wrap{grid-template-columns:1fr;gap:24px}.pmap-svg{order:-1;max-width:560px;margin:0 auto;padding:0 34px}.pm-node text{font-size:30px}.pm-center-t{font-size:19px}}
-@media(max-width:768px){.hero-enso{opacity:.55}}
-
-/* ===== 먹과 한지 — quiet luxury refinements ===== */
-body{background:var(--cream);color:var(--ink2)}
-.intro-body,.card-body,.pmap-d,.pmap-lead{opacity:1!important;color:var(--ink3)!important;font-size:15px!important;line-height:2.05!important}
-.nav-link{opacity:1;color:var(--ink3)}
-.card-arrow{opacity:.9}
-.intro-quote{font-family:'Song Myung',var(--serif-kr)!important;font-style:normal!important;font-size:clamp(22px,2.8vw,30px)!important;color:var(--ink)!important}
-.card-title{font-size:19px!important;color:var(--ink)!important}
-.card-label,.sec-label{color:var(--gold-dk)!important}
-.hero-free,.hero-side{color:#6f6458!important}
-*{border-radius:0!important}
-.divider{background:var(--cream3)!important;opacity:.6}
-
-/* ===== doors ===== */
-.doors{padding:120px 0;background:var(--cream2)}
-.doors-head{margin-bottom:56px}
-.doors-head h2,.books-head h2{font-family:'Song Myung',var(--serif-kr);font-weight:400;font-size:clamp(28px,3.6vw,42px);color:var(--ink);letter-spacing:-.5px;line-height:1.3}
-.door-list{border-top:1px solid var(--ink)}
-.door{display:grid;grid-template-columns:80px 1.1fr 1.6fr 48px;align-items:center;gap:32px;padding:38px 8px;border-bottom:1px solid rgba(30,27,24,.18);text-decoration:none;color:var(--ink);position:relative;transition:background .4s,padding .4s}
-.door::after{content:'';position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--gold);transition:width .6s cubic-bezier(.6,.1,.3,1)}
-.door:hover{background:rgba(255,255,255,.35);padding-left:20px}
-.door:hover::after{width:100%}
-.door-num{font-family:var(--serif-en);font-size:34px;color:var(--gold);line-height:1}
-.door-main{display:flex;flex-direction:column;gap:6px}
-.door-en{font-family:var(--serif-en);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-dk)}
-.door-title{font-family:var(--serif-kr);font-weight:600;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.5px}
-.door-body{font-size:15px;color:var(--ink3);line-height:1.95;word-break:keep-all}
-.door-arrow{font-family:var(--serif-en);font-size:26px;color:var(--ink);transition:transform .4s}
-.door:hover .door-arrow{transform:translateX(8px);color:var(--gold)}
-@media(max-width:768px){.doors{padding:80px 0}.door{grid-template-columns:44px 1fr 24px;gap:14px;padding:28px 0}.door-body{grid-column:2/3}.door-arrow{grid-row:1;grid-column:3}.door-num{font-size:24px}.door:hover{padding-left:0}}
-
-/* ===== books ===== */
-.books-sec{padding:120px 0 110px;background:var(--cream)}
-.books-head{text-align:center;margin-bottom:64px}
-.book-row{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;max-width:1040px;margin:0 auto}
-.book{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
-.book-cover{position:relative;display:block;aspect-ratio:2/3;width:72%;margin:0 auto 30px;padding:30px 22px;transition:transform .5s cubic-bezier(.3,.7,.3,1);box-shadow:0 1px 0 rgba(0,0,0,.05),18px 24px 40px -22px rgba(30,27,24,.55)!important}
-.book-cover::before{content:'';position:absolute;left:0;top:0;bottom:0;width:7px;background:rgba(0,0,0,.12)}
-.book:hover .book-cover{transform:translateY(-8px) rotate(-1deg)}
-.book-cover.ink{background:#1E1B18;color:#efe6d6}
-.book-cover.hanji{background:#E9E1D3;color:#1E1B18;outline:1px solid rgba(30,27,24,.12)}
-.book-cover.brass{background:#6E5733;color:#f3ead9}
-.bc-title{display:block;font-family:'Song Myung',var(--serif-kr);font-size:clamp(18px,1.7vw,22px);line-height:1.4;word-break:keep-all}
-.bc-mark{position:absolute;left:50%;top:68%;transform:translate(-50%,-50%);width:44px;height:44px;border:1px solid currentColor;display:grid;place-items:center;font-family:'Song Myung',serif;font-size:20px;opacity:.55}
-.bc-auth{position:absolute;left:22px;right:22px;bottom:24px;font-size:11px;letter-spacing:2px;opacity:.75}
-.book-auth{font-size:12px;letter-spacing:2px;color:var(--gold-dk);text-align:center;margin-bottom:6px}
-.book-title{font-family:var(--serif-kr);font-weight:600;font-size:19px;text-align:center;margin-bottom:10px}
-.book-body{font-size:14.5px;color:var(--ink3);line-height:1.9;text-align:center;word-break:keep-all;max-width:300px;margin:0 auto}
-.books-note{text-align:center;margin-top:56px;font-size:14px;color:var(--ink3)}
-@media(max-width:860px){.book-row{grid-template-columns:1fr;gap:64px;max-width:340px}.books-sec{padding:80px 0}}
 </style>
 <style>
 /* HERO */
@@ -350,6 +257,100 @@ body{background:var(--cream);color:var(--ink2)}
     text-align: center;
   }
 }
+
+/* ===== 2026-11 redesign: hero enso ===== */
+.hero{background:var(--cream)}
+.hero-paper{position:absolute;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:multiply;background-size:100% 100%;background-repeat:no-repeat;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='2' seed='9'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .5 0 0 0 0 .38 0 0 0 .5 -.2'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23f)'/%3E%3C/svg%3E")}
+.hero-enso{position:absolute;left:50%;top:51%;width:min(820px,96vw);height:min(820px,96vw);transform:translate(-50%,-50%);z-index:1;pointer-events:none}
+.hero-enso .enso-line{stroke-dasharray:1700;stroke-dashoffset:1700;animation:ensoDraw 2.6s .2s cubic-bezier(.6,.1,.3,1) forwards}
+.hero-enso .enso-wash{opacity:0;animation:ensoWash 2s 1.4s forwards}
+@keyframes ensoDraw{to{stroke-dashoffset:0}}
+@keyframes ensoWash{to{opacity:.12}}
+.hero-seal{position:absolute;left:calc(50% + min(300px,34vw));top:calc(50% - min(300px,34vw));width:54px;height:54px;background:var(--seal);color:#f6e9dc;font-family:'Song Myung',var(--serif-kr);font-size:15px;line-height:1.1;display:grid;place-items:center;text-align:center;transform:rotate(-4deg);opacity:0;z-index:3;animation:fadeIn 1s 2.4s forwards}
+.hero-side{position:absolute;left:64px;bottom:72px;writing-mode:vertical-rl;font-family:'Song Myung',var(--serif-kr);font-size:19px;letter-spacing:4px;color:#8a7a66;z-index:2;opacity:0;animation:fadeIn 1.4s 1.8s forwards}
+.hero-label{font-family:var(--serif-kr);letter-spacing:8px;font-size:14px;color:var(--gold-dk)}
+.hero-title{font-family:'Song Myung',var(--serif-kr);font-weight:400;font-size:clamp(60px,9vw,118px);letter-spacing:-2px;line-height:1.1;margin-bottom:8px}
+.hero-desc{font-size:17px;color:var(--ink3);max-width:520px;margin-bottom:40px}
+.hero-free{position:relative;z-index:2;margin-top:16px;font-size:13px;color:#7a6a5a;letter-spacing:.3px;opacity:0;animation:fadeUp 1s 1.35s forwards}
+@media(max-width:768px){.hero-side{display:none}.hero-seal{left:auto;right:22px;top:110px;width:44px;height:44px;font-size:12px}.hero-desc{font-size:15px}}
+
+/* ===== six pillars map ===== */
+.pillars{padding:110px 0;background:var(--cream2,#ede8df);border-top:none}
+.pmap-wrap{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:center}
+.pmap-text h2{font-family:var(--serif-kr);font-weight:900;font-size:clamp(24px,3vw,34px);color:var(--ink);letter-spacing:-1px;line-height:1.35;margin-bottom:16px}
+.pmap-lead{font-size:15px;color:var(--ink3);line-height:2;margin-bottom:32px}
+.pmap-card{border-left:2px solid var(--gold);padding:6px 0 6px 24px;margin-bottom:32px;min-height:170px}
+.pmap-en{font-family:var(--serif-en);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.pmap-title{font-family:var(--serif-kr);font-weight:600;font-size:22px;color:var(--ink);margin:6px 0 8px}
+.pmap-q{font-family:'Song Myung',var(--serif-kr);font-size:18px;color:var(--gold-dk);margin-bottom:10px}
+.pmap-d{font-size:15px;color:var(--ink3);line-height:2;word-break:keep-all}
+.pmap-svg svg{width:100%;height:auto;overflow:visible}
+.pm-ring{fill:none;stroke:var(--gold);stroke-opacity:.35}
+.pm-ring.dash{stroke-dasharray:2 6;stroke-opacity:.3}
+.pm-hex{fill:none;stroke:var(--ink);stroke-opacity:.18}
+.pm-spokes line{stroke:var(--ink);stroke-opacity:.18}
+.pm-node{cursor:pointer;outline:none}
+.pm-node text{font-family:var(--serif-kr);font-size:17px;fill:var(--ink3);transition:fill .3s}
+.pm-dot{fill:var(--cream);stroke:var(--gold);stroke-width:2;transition:all .3s}
+.pm-halo{fill:var(--gold);opacity:0;transition:opacity .3s}
+.pm-node:hover .pm-dot,.pm-node.active .pm-dot,.pm-node:focus .pm-dot{fill:var(--gold)}
+.pm-node.active .pm-halo,.pm-node:focus .pm-halo{opacity:.15}
+.pm-node.active text,.pm-node:hover text{fill:var(--ink);font-weight:600}
+.pm-center{fill:var(--cream);stroke:var(--gold);stroke-width:1.5}
+.pm-center-ring{fill:none;stroke:var(--gold);stroke-opacity:.3}
+.pm-center-t{font-family:'Song Myung',var(--serif-kr);font-size:17px;fill:var(--gold-dk)}
+@media(max-width:900px){.pmap-wrap{grid-template-columns:1fr;gap:24px}.pmap-svg{order:-1;max-width:560px;margin:0 auto;padding:0 34px}.pm-node text{font-size:30px}.pm-center-t{font-size:19px}}
+@media(max-width:768px){.hero-enso{opacity:.55}}
+
+/* ===== 먹과 한지 — quiet luxury refinements ===== */
+body{background:var(--cream);color:var(--ink2)}
+.intro-body,.card-body,.pmap-d,.pmap-lead{opacity:1!important;color:var(--ink3)!important;font-size:15px!important;line-height:2.05!important}
+.nav-link{opacity:1;color:var(--ink3)}
+.card-arrow{opacity:.9}
+.intro-quote{font-family:'Song Myung',var(--serif-kr)!important;font-style:normal!important;font-size:clamp(22px,2.8vw,30px)!important;color:var(--ink)!important}
+.card-title{font-size:19px!important;color:var(--ink)!important}
+.card-label,.sec-label{color:var(--gold-dk)!important}
+.hero-free,.hero-side{color:#6f6458!important}
+*{border-radius:0!important}
+.divider{background:var(--cream3)!important;opacity:.6}
+
+/* ===== doors ===== */
+.doors{padding:120px 0;background:var(--cream2)}
+.doors-head{margin-bottom:56px}
+.doors-head h2,.books-head h2{font-family:'Song Myung',var(--serif-kr);font-weight:400;font-size:clamp(28px,3.6vw,42px);color:var(--ink);letter-spacing:-.5px;line-height:1.3}
+.door-list{border-top:1px solid var(--ink)}
+.door{display:grid;grid-template-columns:80px 1.1fr 1.6fr 48px;align-items:center;gap:32px;padding:38px 8px;border-bottom:1px solid rgba(30,27,24,.18);text-decoration:none;color:var(--ink);position:relative;transition:background .4s,padding .4s}
+.door::after{content:'';position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--gold);transition:width .6s cubic-bezier(.6,.1,.3,1)}
+.door:hover{background:rgba(255,255,255,.35);padding-left:20px}
+.door:hover::after{width:100%}
+.door-num{font-family:var(--serif-en);font-size:34px;color:var(--gold);line-height:1}
+.door-main{display:flex;flex-direction:column;gap:6px}
+.door-en{font-family:var(--serif-en);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-dk)}
+.door-title{font-family:var(--serif-kr);font-weight:600;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.5px}
+.door-body{font-size:15px;color:var(--ink3);line-height:1.95;word-break:keep-all}
+.door-arrow{font-family:var(--serif-en);font-size:26px;color:var(--ink);transition:transform .4s}
+.door:hover .door-arrow{transform:translateX(8px);color:var(--gold)}
+@media(max-width:768px){.doors{padding:80px 0}.door{grid-template-columns:44px 1fr 24px;gap:14px;padding:28px 0}.door-body{grid-column:2/3}.door-arrow{grid-row:1;grid-column:3}.door-num{font-size:24px}.door:hover{padding-left:0}}
+
+/* ===== books ===== */
+.books-sec{padding:120px 0 110px;background:var(--cream)}
+.books-head{text-align:center;margin-bottom:64px}
+.book-row{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;max-width:1040px;margin:0 auto}
+.book{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
+.book-cover{position:relative;display:block;aspect-ratio:2/3;width:72%;margin:0 auto 30px;padding:30px 22px;transition:transform .5s cubic-bezier(.3,.7,.3,1);box-shadow:0 1px 0 rgba(0,0,0,.05),18px 24px 40px -22px rgba(30,27,24,.55)!important}
+.book-cover::before{content:'';position:absolute;left:0;top:0;bottom:0;width:7px;background:rgba(0,0,0,.12)}
+.book:hover .book-cover{transform:translateY(-8px) rotate(-1deg)}
+.book-cover.ink{background:#1E1B18;color:#efe6d6}
+.book-cover.hanji{background:#E9E1D3;color:#1E1B18;outline:1px solid rgba(30,27,24,.12)}
+.book-cover.brass{background:#6E5733;color:#f3ead9}
+.bc-title{display:block;font-family:'Song Myung',var(--serif-kr);font-size:clamp(18px,1.7vw,22px);line-height:1.4;word-break:keep-all}
+.bc-mark{position:absolute;left:50%;top:68%;transform:translate(-50%,-50%);width:44px;height:44px;border:1px solid currentColor;display:grid;place-items:center;font-family:'Song Myung',serif;font-size:20px;opacity:.55}
+.bc-auth{position:absolute;left:22px;right:22px;bottom:24px;font-size:11px;letter-spacing:2px;opacity:.75}
+.book-auth{font-size:12px;letter-spacing:2px;color:var(--gold-dk);text-align:center;margin-bottom:6px}
+.book-title{font-family:var(--serif-kr);font-weight:600;font-size:19px;text-align:center;margin-bottom:10px}
+.book-body{font-size:14.5px;color:var(--ink3);line-height:1.9;text-align:center;word-break:keep-all;max-width:300px;margin:0 auto}
+.books-note{text-align:center;margin-top:56px;font-size:14px;color:var(--ink3)}
+@media(max-width:860px){.book-row{grid-template-columns:1fr;gap:64px;max-width:340px}.books-sec{padding:80px 0}}
 </style>
 </head>
 <body>
