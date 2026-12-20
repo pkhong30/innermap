@@ -336,7 +336,7 @@ body{background:var(--cream);color:var(--ink2)}
 /* ===== books ===== */
 .books-sec{padding:120px 0 110px;background:var(--cream)}
 .books-head{text-align:center;margin-bottom:64px}
-.book-row{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;max-width:1040px;margin:0 auto}
+.book-row{display:grid;grid-template-columns:repeat(3,1fr);gap:72px 56px;max-width:1040px;margin:0 auto}
 .book{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
 .book-cover{position:relative;display:block;aspect-ratio:2/3;width:72%;margin:0 auto 30px;padding:30px 22px;transition:transform .5s cubic-bezier(.3,.7,.3,1);box-shadow:0 1px 0 rgba(0,0,0,.05),18px 24px 40px -22px rgba(30,27,24,.55)!important}
 .book-cover::before{content:'';position:absolute;left:0;top:0;bottom:0;width:7px;background:rgba(0,0,0,.12)}
@@ -348,7 +348,7 @@ body{background:var(--cream);color:var(--ink2)}
 .bc-mark{position:absolute;left:50%;top:68%;transform:translate(-50%,-50%);width:44px;height:44px;border:1px solid currentColor;display:grid;place-items:center;font-family:'Song Myung',serif;font-size:20px;opacity:.55}
 .bc-auth{position:absolute;left:22px;right:22px;bottom:24px;font-size:11px;letter-spacing:2px;opacity:.75}
 .book-auth{font-size:12px;letter-spacing:2px;color:var(--gold-dk);text-align:center;margin-bottom:6px}
-.book-title{font-family:var(--serif-kr);font-weight:600;font-size:19px;text-align:center;margin-bottom:10px}
+.book-title{font-family:var(--serif-kr);font-weight:600;font-size:19px;text-align:center;margin-bottom:10px;word-break:keep-all}
 .book-body{font-size:14.5px;color:var(--ink3);line-height:1.9;text-align:center;word-break:keep-all;max-width:300px;margin:0 auto}
 .books-note{text-align:center;margin-top:56px;font-size:14px;color:var(--ink3)}
 @media(max-width:860px){.book-row{grid-template-columns:1fr;gap:64px;max-width:340px}.books-sec{padding:80px 0}}
@@ -570,26 +570,44 @@ n.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.prev
       <h2>글로 이어지는 여정</h2>
     </div>
     <div class="book-row">
-      <a href="https://www.millie.co.kr/v4/book/deb89d5238c14603" target="_blank" rel="noopener" class="book reveal">
+      <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013960294" target="_blank" rel="noopener" class="book reveal">
+        <span class="book-cover ink" aria-hidden="true"><span class="bc-title">값을 치르지<br>않는 선택은<br>없다</span><span class="bc-mark">內</span><span class="bc-auth">유향숙 · 홍승환</span></span>
+        <span class="book-auth">유향숙 · 홍승환</span>
+        <span class="book-title">값을 치르지 않는 선택은 없다</span>
+        <span class="book-body">상담실을 찾는 사람들은 아무것도 잃지 않는 길이 어딘가 있으리라 믿는다. 그러나 값을 치르지 않는 선택은 없다.</span>
+      </a>
+      <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013936854" target="_blank" rel="noopener" class="book reveal d1">
+        <span class="book-cover hanji" aria-hidden="true"><span class="bc-title">예수와 붓다는<br>같은 곳을<br>가리켰다</span><span class="bc-mark">內</span><span class="bc-auth">홍승환</span></span>
+        <span class="book-auth">홍승환</span>
+        <span class="book-title">예수와 붓다는 같은 곳을 가리켰다</span>
+        <span class="book-body">도마복음의 예수가 말한 자리에 금강경과 도덕경을, 그 곁에 소크라테스와 스피노자와 칸트를 나란히 세운 책.</span>
+      </a>
+      <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013940779" target="_blank" rel="noopener" class="book reveal d2">
+        <span class="book-cover brass" aria-hidden="true"><span class="bc-title">세상이<br>버거워질 때<br>철학을 읽습니다</span><span class="bc-mark">內</span><span class="bc-auth">고영운 · 홍승환</span></span>
+        <span class="book-auth">고영운 · 홍승환</span>
+        <span class="book-title">세상이 버거워질 때 철학을 읽습니다</span>
+        <span class="book-body">오래 붙들어 온 것이 더는 우리를 붙들어 주지 못할 때 세상은 무거워진다. 그때 함께 읽는 철학.</span>
+      </a>
+      <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013534424" target="_blank" rel="noopener" class="book reveal">
         <span class="book-cover ink" aria-hidden="true"><span class="bc-title">엄마라는 감옥</span><span class="bc-mark">內</span><span class="bc-auth">유향숙 · 홍승환</span></span>
         <span class="book-auth">유향숙 · 홍승환</span>
         <span class="book-title">엄마라는 감옥</span>
         <span class="book-body">새장 문을 여는 열쇠. 두 상담사가 1년 동안 나눈 대화에서 태어난, 엄마와의 관계를 묻는 책.</span>
       </a>
-      <a href="https://www.aladin.co.kr/Search/wSearchResult.aspx?AuthorSearch=%ED%99%8D%EC%8A%B9%ED%99%98@10777449&BranchType=9" target="_blank" rel="noopener" class="book reveal d1">
+      <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013534426" target="_blank" rel="noopener" class="book reveal d1">
         <span class="book-cover hanji" aria-hidden="true"><span class="bc-title">우리가<br>진실이라고<br>부르는 것들</span><span class="bc-mark">內</span><span class="bc-auth">홍승환 · 고영운</span></span>
         <span class="book-auth">홍승환 · 고영운</span>
         <span class="book-title">우리가 진실이라고 부르는 것들 1 · 2</span>
         <span class="book-body">신, 자아, 역사, 자본을 해부하고, 초연결 사회의 노이즈 속에서 나만의 진실을 식별하는 대화.</span>
       </a>
-      <a href="https://www.aladin.co.kr/Search/wSearchResult.aspx?AuthorSearch=%ED%99%8D%EC%8A%B9%ED%99%98@10777449&BranchType=9" target="_blank" rel="noopener" class="book reveal d2">
-        <span class="book-cover brass" aria-hidden="true"><span class="bc-title">멈추는 자가 살아난다</span><span class="bc-mark">內</span><span class="bc-auth">홍승환</span></span>
+      <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013534425" target="_blank" rel="noopener" class="book reveal d2">
+        <span class="book-cover brass" aria-hidden="true"><span class="bc-title">멈추는자가<br>살아난다</span><span class="bc-mark">內</span><span class="bc-auth">홍승환</span></span>
         <span class="book-auth">홍승환</span>
-        <span class="book-title">멈추는 자가 살아난다</span>
+        <span class="book-title">멈추는자가 살아난다</span>
         <span class="book-body">감정의 폭풍 속에서 나를 되찾는 법.</span>
       </a>
     </div>
-    <p class="books-note reveal">전자책은 알라딘 · 교보문고 · 예스24 · 밀리의 서재에서 만날 수 있습니다.</p>
+    <p class="books-note reveal">전자책은 알라딘 · 교보문고 · 예스24 · 밀리의 서재에서 만날 수 있습니다. 표지를 누르면 교보문고 전자책 페이지로 이동합니다.</p>
   </div>
 </section>
 
